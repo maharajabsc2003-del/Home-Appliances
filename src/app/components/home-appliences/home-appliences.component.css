@@ -1,0 +1,744 @@
+/*==================================================
+PREMIUM FEATURED PRODUCTS
+Home Appliances
+Grayscale (Black / White / Gray) Edition
+==================================================*/
+
+.bg-soft-gray{
+
+    padding:100px 0;
+
+    background:
+        radial-gradient(circle at top left,#eef1f5 0%,transparent 35%),
+        radial-gradient(circle at bottom right,#f3f4f6 0%,transparent 35%),
+        linear-gradient(135deg,#fafafa,#fdfdfd,#ffffff);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Floating Glow */
+
+.bg-soft-gray::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(31,41,55,.08);
+
+    filter:blur(120px);
+
+    top:-150px;
+
+    left:-120px;
+
+}
+
+.bg-soft-gray::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:rgba(100,116,139,.08);
+
+    filter:blur(120px);
+
+    right:-120px;
+
+    bottom:-120px;
+
+}
+
+/*==================================
+Heading
+==================================*/
+
+.section-label{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    backdrop-filter:blur(18px);
+
+}
+
+.label-appliance{
+
+    color:#4B5563;
+
+    background:rgba(75,85,99,.12);
+
+    border:1px solid rgba(75,85,99,.25);
+
+}
+
+h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+/*==================================================
+GLASS PRODUCT CARD
+==================================================*/
+
+.hn-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border:none;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.38);
+
+    backdrop-filter:blur(24px);
+    -webkit-backdrop-filter:blur(24px);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    box-shadow:
+        0 15px 40px rgba(15,23,42,.08),
+        inset 0 2px rgba(255,255,255,.75);
+
+    transition:.45s ease;
+
+}
+
+/* Glass Reflection */
+
+.hn-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-80%;
+
+    top:0;
+
+    width:50%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.75),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    transition:1s;
+
+}
+
+.hn-card:hover::before{
+
+    left:160%;
+
+}
+
+/* Hover Effect */
+
+.hn-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+        0 30px 55px rgba(15,23,42,.18),
+        inset 0 2px rgba(255,255,255,.9);
+
+}
+
+/*==================================================
+PRODUCT IMAGE
+==================================================*/
+
+.hn-product-thumb{
+
+    position:relative;
+
+    height:260px;
+
+    overflow:hidden;
+
+    border-radius:28px 28px 0 0;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,.25),
+        rgba(255,255,255,.08)
+    );
+
+}
+
+/* Product Image */
+
+.hn-img-cover{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.55s ease;
+
+}
+
+/* Zoom */
+
+.hn-card:hover .hn-img-cover{
+
+    transform:scale(1.08);
+
+}
+
+/* Dark Overlay */
+
+.hn-product-thumb::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.15)
+    );
+
+}
+
+/*==================================================
+PRODUCT TAG
+==================================================*/
+
+.hn-tag{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    color:#fff;
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.15);
+
+    z-index:2;
+
+}
+
+.bg-hn-secondary{
+
+    background:linear-gradient(135deg,#6B7280,#4B5563);
+
+}
+
+/*==================================================
+PRODUCT DETAILS
+==================================================*/
+
+.hn-card .p-4{
+
+    padding:28px !important;
+
+}
+
+.hn-card h6{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+    margin-bottom:10px;
+
+    transition:.3s;
+
+}
+
+.hn-card:hover h6{
+
+    color:#1F2937;
+
+}
+
+/*==================================================
+RATING
+==================================================*/
+
+.bi-star-fill{
+
+    color:#4B5563;
+
+    font-size:15px;
+
+    margin-right:2px;
+
+}
+
+.text-muted-soft{
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
+
+/*==================================================
+PRICE
+==================================================*/
+
+.fw-bold.fs-5{
+
+    font-size:28px !important;
+
+    color:#1F2937;
+
+    font-weight:700 !important;
+
+}
+
+.text-decoration-line-through{
+
+    color:#94a3b8 !important;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+VIEW ALL BUTTON
+==================================================*/
+
+.btn-hn-outline{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:13px 30px;
+
+    border-radius:50px;
+
+    border:2px solid rgba(31,41,55,.35);
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(20px);
+
+    color:#1F2937;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.4s;
+
+}
+
+.btn-hn-outline::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:45%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.9),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.8s;
+
+}
+
+.btn-hn-outline:hover::before{
+
+    left:160%;
+
+}
+
+.btn-hn-outline:hover{
+
+    color:#fff;
+
+    border-color:#1F2937;
+
+    background:linear-gradient(135deg,#374151,#1F2937);
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 20px 35px rgba(15,23,42,.30);
+
+}
+
+/*==================================================
+ADD TO CART BUTTON
+==================================================*/
+
+.btn-hn-primary{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border:none;
+
+    border-radius:50px;
+
+    padding:12px 24px;
+
+    color:#fff;
+
+    font-weight:600;
+
+    background:linear-gradient(135deg,#1F2937,#374151);
+
+    box-shadow:
+        0 12px 25px rgba(15,23,42,.28);
+
+    transition:.35s;
+
+}
+
+.btn-hn-primary::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:45%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.85),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.8s ease;
+
+}
+
+.btn-hn-primary:hover::before{
+
+    left:160%;
+
+}
+
+.btn-hn-primary:hover{
+
+    color:#fff;
+
+    transform:translateY(-4px);
+
+    background:linear-gradient(135deg,#374151,#1F2937);
+
+    box-shadow:
+        0 18px 34px rgba(15,23,42,.35);
+
+}
+
+/*==================================================
+PREMIUM HOVER EFFECTS
+==================================================*/
+
+.hn-card{
+
+    animation:floatCard 6s ease-in-out infinite;
+
+}
+
+.hn-card:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+.hn-card:nth-child(3){
+
+    animation-delay:.8s;
+
+}
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* Hover overrides animation */
+
+.hn-card:hover{
+
+    animation:none;
+
+    transform:translateY(-14px) scale(1.02);
+
+}
+
+/*==================================================
+IMAGE GLOW
+==================================================*/
+
+.hn-product-thumb::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:radial-gradient(
+        circle at top,
+        rgba(255,255,255,.35),
+        transparent 70%
+    );
+
+    z-index:1;
+
+    pointer-events:none;
+
+}
+
+/*==================================================
+PRICE ROW
+==================================================*/
+
+.d-flex.align-items-center.gap-2{
+
+    margin-top:12px;
+
+    align-items:center;
+
+}
+
+/*==================================================
+SMOOTH TRANSITIONS
+==================================================*/
+
+.hn-card,
+.hn-product-thumb,
+.hn-img-cover,
+.btn-hn-outline,
+.hn-tag,
+h6{
+
+    transition:all .4s ease;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:991px){
+
+    .bg-soft-gray{
+
+        padding:80px 0;
+
+    }
+
+    h2{
+
+        font-size:34px;
+
+    }
+
+    .hn-product-thumb{
+
+        height:220px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+    .section-label{
+
+        font-size:12px;
+
+        padding:7px 16px;
+
+    }
+
+    .hn-card{
+
+        border-radius:22px;
+
+    }
+
+    .hn-product-thumb{
+
+        height:200px;
+
+        border-radius:22px 22px 0 0;
+
+    }
+
+    .hn-card .p-4{
+
+        padding:22px !important;
+
+    }
+
+    .hn-card h6{
+
+        font-size:18px;
+
+    }
+
+    .fw-bold.fs-5{
+
+        font-size:24px !important;
+
+    }
+
+    .btn-hn-outline{
+
+        width:100%;
+
+        justify-content:center;
+
+        text-align:center;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .bg-soft-gray{
+
+        padding:60px 0;
+
+    }
+
+    h2{
+
+        font-size:24px;
+
+    }
+
+    .hn-product-thumb{
+
+        height:180px;
+
+    }
+
+    .hn-tag{
+
+        font-size:11px;
+
+        padding:6px 14px;
+
+    }
+
+    .hn-card h6{
+
+        font-size:17px;
+
+    }
+
+    .fw-bold.fs-5{
+
+        font-size:22px !important;
+
+    }
+
+}

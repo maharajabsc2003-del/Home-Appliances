@@ -1,0 +1,1248 @@
+/*==================================================
+APPLE LIQUID GLASS HERO
+HomeNest Furniture & Appliances
+Grayscale (Black / White / Gray) Edition
+PART 1
+==================================================*/
+
+/*=========================================
+GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+/*=========================================
+HERO SECTION
+=========================================*/
+
+#home{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at top left,#eef1f5 0%,transparent 35%),
+        radial-gradient(circle at top right,#f3f4f6 0%,transparent 30%),
+        radial-gradient(circle at bottom left,#e5e7eb 0%,transparent 35%),
+        linear-gradient(135deg,#fafafa,#ffffff,#f8fafc);
+
+    padding-bottom:70px;
+
+}
+
+/*=========================================
+BACKGROUND GLOW
+=========================================*/
+
+#home::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:550px;
+    height:550px;
+
+    top:-220px;
+    left:-180px;
+
+    border-radius:50%;
+
+    background:rgba(31,41,55,.14);
+
+    filter:blur(130px);
+
+    z-index:0;
+
+}
+
+#home::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+    height:450px;
+
+    right:-160px;
+    bottom:-160px;
+
+    border-radius:50%;
+
+    background:rgba(100,116,139,.16);
+
+    filter:blur(120px);
+
+    z-index:0;
+
+}
+
+/*=========================================
+CAROUSEL
+=========================================*/
+
+#hnHeroCarousel{
+
+    position:relative;
+
+    z-index:2;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+        0 30px 60px rgba(15,23,42,.14);
+
+}
+
+/*=========================================
+SLIDE
+=========================================*/
+
+.hn-hero-slide{
+
+    position:relative;
+
+    height:90vh;
+
+    min-height:700px;
+
+    overflow:hidden;
+
+}
+
+/*=========================================
+IMAGE
+=========================================*/
+
+.hn-hero-slide img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transform:scale(1.06);
+
+    transition:transform 8s ease;
+
+}
+
+.carousel-item.active .hn-hero-slide img{
+
+    transform:scale(1.12);
+
+}
+
+/*=========================================
+OVERLAY
+=========================================*/
+
+.hn-hero-slide-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    backdrop-filter:blur(2px);
+
+    -webkit-backdrop-filter:blur(2px);
+
+}
+
+/*=========================================
+CONTENT
+=========================================*/
+
+.hn-hero-slide-content{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:center;
+
+    z-index:5;
+
+}
+
+/*=========================================
+GLASS CARD
+=========================================*/
+
+.hn-hero-slide-content .col-lg-6{
+
+    position:relative;
+
+    padding:55px;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(25px);
+
+    -webkit-backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.28);
+
+    box-shadow:
+
+        0 25px 60px rgba(15,23,42,.15),
+
+        inset 0 1px rgba(255,255,255,.55),
+
+        inset 0 -1px rgba(255,255,255,.10);
+
+}
+
+/*=========================================
+GLASS SHINE
+=========================================*/
+
+.hn-hero-slide-content .col-lg-6::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-35%;
+
+    top:-40%;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.22);
+
+    filter:blur(25px);
+
+}
+
+.hn-hero-slide-content .col-lg-6::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.18),
+
+        transparent 45%
+
+    );
+
+    pointer-events:none;
+
+}
+
+/*=========================================
+TEXT
+=========================================*/
+
+.hn-hero-slide h1{
+
+    font-size:58px;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+    color:#fff;
+
+    text-shadow:
+
+        0 8px 30px rgba(0,0,0,.30);
+
+}
+
+.hn-hero-slide p{
+
+    font-size:18px;
+
+    color:rgba(255,255,255,.92)!important;
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+APPLE LIQUID GLASS HERO
+PART - 2
+Buttons | Labels | Indicators | Arrows
+==================================================*/
+
+/*=========================================
+SECTION LABEL
+=========================================*/
+
+.section-label{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 26px;
+
+    border-radius:50px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#fff;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.30);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.12),
+        inset 0 1px rgba(255,255,255,.55);
+
+}
+
+.label-furniture{
+
+    background:linear-gradient(
+        135deg,
+        rgba(31,41,55,.40),
+        rgba(75,85,99,.28)
+    );
+
+}
+
+.label-appliance{
+
+    background:linear-gradient(
+        135deg,
+        rgba(75,85,99,.40),
+        rgba(107,114,128,.28)
+    );
+
+}
+
+/*=========================================
+PRIMARY BUTTON
+=========================================*/
+
+.btn-hn-primary{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:16px 38px;
+
+    border:none;
+
+    border-radius:50px;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1F2937,
+            #374151
+        );
+
+    box-shadow:
+        0 18px 40px rgba(15,23,42,.35);
+
+    transition:.4s ease;
+
+}
+
+.btn-hn-primary::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-130%;
+
+    width:45%;
+
+    height:100%;
+
+    background:
+        linear-gradient(
+            120deg,
+            transparent,
+            rgba(255,255,255,.9),
+            transparent
+        );
+
+    transform:skewX(-25deg);
+
+    transition:.9s;
+
+}
+
+.btn-hn-primary:hover::before{
+
+    left:170%;
+
+}
+
+.btn-hn-primary:hover{
+
+    color:#fff;
+
+    transform:
+        translateY(-5px)
+        scale(1.03);
+
+    box-shadow:
+        0 25px 50px rgba(15,23,42,.45);
+
+}
+
+/*=========================================
+SECONDARY BUTTON
+=========================================*/
+
+.btn-hn-secondary{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:16px 38px;
+
+    border-radius:50px;
+
+    border:1px solid rgba(255,255,255,.35);
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:
+        rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    transition:.35s;
+
+}
+
+.btn-hn-secondary:hover{
+
+    color:#fff;
+
+    background:
+        rgba(255,255,255,.20);
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 20px 40px rgba(255,255,255,.18);
+
+}
+
+/*=========================================
+CAROUSEL INDICATORS
+=========================================*/
+
+.carousel-indicators{
+
+    bottom:28px;
+
+}
+
+.carousel-indicators button{
+
+    width:14px;
+
+    height:14px;
+
+    border-radius:50%;
+
+    margin:0 7px;
+
+    border:none;
+
+    opacity:.6;
+
+    background:#fff;
+
+    transition:.35s;
+
+}
+
+.carousel-indicators .active{
+
+    width:45px;
+
+    border-radius:30px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #1F2937,
+            #6B7280
+        );
+
+    opacity:1;
+
+}
+
+/*=========================================
+CAROUSEL ARROWS
+=========================================*/
+
+.carousel-control-prev,
+
+.carousel-control-next{
+
+    width:70px;
+
+}
+
+.carousel-control-prev-icon,
+
+.carousel-control-next-icon{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    background-color:
+        rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    padding:18px;
+
+    transition:.35s;
+
+}
+
+.carousel-control-prev:hover
+.carousel-control-prev-icon,
+
+.carousel-control-next:hover
+.carousel-control-next-icon{
+
+    background:
+        rgba(31,41,55,.45);
+
+    transform:scale(1.08);
+
+}
+
+/*=========================================
+TEXT ANIMATION
+=========================================*/
+
+.carousel-item.active h1{
+
+    animation:
+        fadeUp .9s ease;
+
+}
+
+.carousel-item.active p{
+
+    animation:
+        fadeUp 1.2s ease;
+
+}
+
+.carousel-item.active .btn{
+
+    animation:
+        fadeUp 1.5s ease;
+
+}
+
+/*=========================================
+KEYFRAMES
+=========================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+/*==================================================
+APPLE LIQUID GLASS HERO
+PART - 3
+Stats | Floating Glass | Premium Effects
+==================================================*/
+
+/*=========================================
+STATS SECTION
+=========================================*/
+
+.bg-light-warm{
+
+    position:relative;
+
+    margin-top:-70px;
+
+    z-index:20;
+
+    background:transparent !important;
+
+}
+
+/*=========================================
+GLASS STATS CARD
+=========================================*/
+
+.bg-light-warm .container{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.14);
+
+    backdrop-filter:blur(30px);
+    -webkit-backdrop-filter:blur(30px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+        0 25px 60px rgba(15,23,42,.14),
+        inset 0 1px rgba(255,255,255,.55),
+        inset 0 -1px rgba(255,255,255,.12);
+
+}
+
+/*=========================================
+GLASS REFLECTION
+=========================================*/
+
+.bg-light-warm .container::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    top:-180px;
+    left:-120px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.20);
+
+    filter:blur(25px);
+
+}
+
+.bg-light-warm .container::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:280px;
+    height:280px;
+
+    right:-80px;
+    bottom:-80px;
+
+    border-radius:50%;
+
+    background:rgba(100,116,139,.20);
+
+    filter:blur(35px);
+
+}
+
+/*=========================================
+STAT ITEM
+=========================================*/
+
+.bg-light-warm .col-6{
+
+    position:relative;
+
+    padding:18px;
+
+    transition:.4s ease;
+
+    border-radius:25px;
+
+}
+
+.bg-light-warm .col-6:hover{
+
+    transform:translateY(-8px);
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+}
+
+/*=========================================
+NUMBER
+=========================================*/
+
+.bg-light-warm h3{
+
+    font-size:42px;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+
+    color:#1F2937;
+
+    text-shadow:
+
+        0 5px 18px rgba(15,23,42,.25);
+
+}
+
+/*=========================================
+LABEL
+=========================================*/
+
+.text-muted-soft{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#64748b;
+
+}
+
+/*=========================================
+VERTICAL DIVIDER
+=========================================*/
+
+.bg-light-warm .col-md-3:not(:last-child)::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:0;
+
+    top:18%;
+
+    width:1px;
+
+    height:64%;
+
+    background:linear-gradient(
+        transparent,
+        rgba(31,41,55,.25),
+        transparent
+    );
+
+}
+
+/*=========================================
+FLOATING ANIMATION
+=========================================*/
+
+.bg-light-warm .col-md-3{
+
+    animation:floatCard 5s ease-in-out infinite;
+
+}
+
+.bg-light-warm .col-md-3:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+.bg-light-warm .col-md-3:nth-child(3){
+
+    animation-delay:.8s;
+
+}
+
+.bg-light-warm .col-md-3:nth-child(4){
+
+    animation-delay:1.2s;
+
+}
+
+@keyframes floatCard{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+/*=========================================
+GRAY GLOW
+=========================================*/
+
+.bg-light-warm h3::after{
+
+    content:"";
+
+    display:block;
+
+    width:45px;
+
+    height:4px;
+
+    margin:12px auto 0;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        90deg,
+        #1F2937,
+        #6B7280
+    );
+
+}
+
+/*=========================================
+HOVER GLOW
+=========================================*/
+
+.bg-light-warm .col-md-3:hover{
+
+    box-shadow:
+
+        0 20px 35px rgba(15,23,42,.14);
+
+}
+
+/*========================================
+BUTTONS
+========================================*/
+
+.btn-hn-primary{
+    position:relative;
+    overflow:hidden;
+    border:none;
+    border-radius:50px;
+    padding:15px 38px;
+    font-size:16px;
+    font-weight:600;
+    color:#fff;
+    text-decoration:none;
+
+    background:linear-gradient(135deg,#374151,#1F2937);
+
+    box-shadow:
+        0 15px 30px rgba(15,23,42,.35);
+
+    transition:.4s;
+}
+
+.btn-hn-primary::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:45%;
+    height:100%;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.9),
+        transparent
+    );
+    transform:skewX(-25deg);
+    transition:.8s;
+}
+
+.btn-hn-primary:hover::before{
+    left:160%;
+}
+
+.btn-hn-primary:hover{
+    transform:translateY(-5px);
+    color:#fff;
+
+    box-shadow:
+        0 25px 45px rgba(15,23,42,.45);
+}
+
+/* Secondary Button */
+
+.btn-hn-secondary{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border:none;
+
+    border-radius:50px;
+
+    padding:15px 38px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    background:linear-gradient(135deg,#6B7280,#4B5563);
+
+    box-shadow:
+        0 15px 30px rgba(75,85,99,.35);
+
+    transition:.4s;
+
+}
+
+.btn-hn-secondary::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:45%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.85),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.8s;
+
+}
+
+.btn-hn-secondary:hover::before{
+    left:160%;
+}
+
+.btn-hn-secondary:hover{
+
+    color:#fff;
+
+    transform:translateY(-5px);
+
+    box-shadow:
+        0 25px 45px rgba(75,85,99,.45);
+
+}
+
+/* Outline Button */
+
+.btn-outline-light{
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    border-radius:50px;
+
+    padding:15px 38px;
+
+    transition:.4s;
+
+}
+
+.btn-outline-light:hover{
+
+    background:rgba(255,255,255,.25);
+
+    transform:translateY(-5px);
+
+}
+
+/*========================================
+INDICATORS
+========================================*/
+
+.carousel-indicators{
+
+    bottom:30px;
+
+}
+
+.carousel-indicators button{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:rgba(255,255,255,.45);
+
+    transition:.35s;
+
+}
+
+.carousel-indicators .active{
+
+    width:34px;
+
+    border-radius:30px;
+
+    background:#1F2937;
+
+}
+
+/*========================================
+ARROWS
+========================================*/
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    backdrop-filter:blur(20px);
+
+    background-color:rgba(255,255,255,.18);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    transition:.35s;
+
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon{
+
+    transform:scale(1.12);
+
+    background-color:rgba(31,41,55,.75);
+
+}
+
+/*========================================
+BOTTOM STATS
+========================================*/
+
+.bg-light-warm{
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.55),
+            rgba(255,255,255,.25)
+        );
+
+    backdrop-filter:blur(30px);
+
+    border-top:1px solid rgba(255,255,255,.45);
+
+}
+
+.bg-light-warm .row{
+
+    background:rgba(255,255,255,.22);
+
+    border-radius:30px;
+
+    padding:30px;
+
+    backdrop-filter:blur(25px);
+
+    box-shadow:
+        0 15px 40px rgba(15,23,42,.08);
+
+}
+
+.bg-light-warm h3{
+
+    color:#1F2937;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.text-muted-soft{
+
+    color:#64748b;
+
+    font-size:15px;
+
+}
+
+
+/*========================================
+RESPONSIVE
+========================================*/
+
+@media(max-width:991px){
+
+    .hn-hero-slide{
+
+        height:620px;
+
+    }
+
+    .hn-hero-slide-content{
+
+        padding-top:120px;
+
+    }
+
+    .display-5{
+
+        font-size:42px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hn-hero-slide{
+
+        height:560px;
+
+    }
+
+    .hn-hero-slide-content{
+
+        padding-top:100px;
+
+    }
+
+    .display-5{
+
+        font-size:34px;
+
+    }
+
+    .lead{
+
+        font-size:16px;
+
+    }
+
+    .btn-hn-primary,
+    .btn-hn-secondary,
+    .btn-outline-light{
+
+        width:100%;
+
+        margin-bottom:12px;
+
+        text-align:center;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .display-5{
+
+        font-size:28px;
+
+    }
+
+    .section-label{
+
+        font-size:12px;
+
+    }
+
+    .hn-hero-slide{
+
+        height:500px;
+
+    }
+
+}

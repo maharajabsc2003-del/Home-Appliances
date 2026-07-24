@@ -1,0 +1,24 @@
+<section class="section-padding bg-light-warm">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label label-appliance">Testimonials</span>
+      <h2 class="mt-3">What Our Customers Say</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let t of testimonials">
+        <div class="hn-card bg-white p-4 h-100">
+          <i class="bi bi-quote fs-1 text-brand-primary opacity-50"></i>
+          <p class="mb-4">{{ t.quote }}</p>
+          <div class="d-flex align-items-center gap-3">
+            <img [src]="t.avatar" [alt]="t.name" class="hn-avatar-img" />
+            <div>
+              <h6 class="mb-0">{{ t.name }}</h6>
+              <small class="text-muted-soft">{{ t.location }}</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

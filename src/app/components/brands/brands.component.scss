@@ -1,0 +1,201 @@
+/*==================================================
+TRUSTED BRANDS SECTION
+Grayscale (Black / White / Gray) Edition
+==================================================*/
+
+.bg-white.border-top.border-bottom{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-color:rgba(31,41,55,.10) !important;
+
+}
+
+.text-muted-soft{
+
+    color:#64748b;
+
+}
+
+/*=========================================
+INFINITE MARQUEE LOOP (Right → Left)
+=========================================*/
+
+.hn-brand-marquee{
+
+    overflow:hidden;
+
+    width:100%;
+
+    position:relative;
+
+    mask-image:linear-gradient(
+        to right,
+        transparent,
+        black 6%,
+        black 94%,
+        transparent
+    );
+
+    -webkit-mask-image:linear-gradient(
+        to right,
+        transparent,
+        black 6%,
+        black 94%,
+        transparent
+    );
+
+}
+
+.hn-brand-track{
+
+    height: 50px;
+
+    display:flex;
+
+    flex-wrap:nowrap;
+
+    gap:18px;
+
+    width:max-content;
+
+    animation:hnBrandMarquee 22s linear infinite;
+
+}
+
+.hn-brand-marquee:hover .hn-brand-track{
+
+    animation-play-state:paused;
+
+}
+
+@keyframes hnBrandMarquee{
+
+    0%{
+
+        transform:translateX(0);
+
+    }
+
+    100%{
+
+        transform:translateX(-50%);
+
+    }
+
+}
+
+/*=========================================
+BRAND CHIP
+=========================================*/
+
+.hn-brand-chip{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    flex:0 0 auto;
+
+    white-space:nowrap;
+
+    padding:12px 28px;
+
+    border-radius:50px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#1e293b;
+
+    cursor:default;
+
+    background:rgba(255,255,255,.5);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(31,41,55,.14);
+
+    box-shadow:
+        0 10px 25px rgba(15,23,42,.06),
+        inset 0 1px rgba(255,255,255,.8);
+
+    transition:.4s ease;
+
+}
+
+/* Shine Sweep */
+
+.hn-brand-chip::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:45%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.8),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.8s;
+
+}
+
+.hn-brand-chip:hover::before{
+
+    left:160%;
+
+}
+
+/* Hover */
+
+.hn-brand-chip:hover{
+
+    color:#fff;
+
+    transform:translateY(-4px);
+
+    background:linear-gradient(135deg,#1F2937,#374151);
+
+    border-color:rgba(31,41,55,.45);
+
+    box-shadow:
+        0 18px 34px rgba(15,23,42,.22);
+
+}
+
+/*=========================================
+Responsive
+=========================================*/
+
+@media(max-width:768px){
+
+    .hn-brand-chip{
+
+        padding:10px 20px;
+
+        font-size:13px;
+
+    }
+
+}

@@ -1,0 +1,298 @@
+<div class="feedback-page">
+
+    <div class="container py-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-xl-8 col-lg-9 col-md-10">
+
+                <div class="glass-card">
+
+                    <div class="glass-header text-center">
+
+                        <div class="glass-logo">
+
+                            <i class="bi bi-chat-heart-fill"></i>
+
+                        </div>
+
+                        <h1 class="mt-3 mb-2">
+                            Customer Feedback
+                        </h1>
+
+                        <p class="mb-0">
+                            Your feedback helps us build a better Maharaja.
+                        </p>
+
+                    </div>
+
+                    <hr class="glass-line">
+
+                    <form [formGroup]="feedbackForm" (ngSubmit)="submitFeedback()">
+                        <div class="row g-4">
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Full Name *
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-person"></i>
+
+                                    <input type="text" formControlName="fullName" placeholder="Enter your full name"
+                                        [class.input-invalid]="feedbackForm.get('fullName')?.invalid && feedbackForm.get('fullName')?.touched">
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="feedbackForm.get('fullName')?.invalid && feedbackForm.get('fullName')?.touched">
+                                    Enter a valid name (letters only).
+                                </small>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Mobile Number *
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-telephone"></i>
+
+                                    <input type="text" maxlength="10" formControlName="mobile"
+                                        placeholder="+91 9876543210" inputmode="numeric"
+                                        [class.input-invalid]="feedbackForm.get('mobile')?.invalid && feedbackForm.get('mobile')?.touched"
+                                        (input)="onMobileInput($event)">
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="feedbackForm.get('mobile')?.invalid && feedbackForm.get('mobile')?.touched">
+                                    Enter a valid 10-digit mobile number.
+                                </small>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Email Address *
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-envelope"></i>
+
+                                    <input type="email" formControlName="email" placeholder="your@email.com"
+                                        [class.input-invalid]="feedbackForm.get('email')?.invalid && feedbackForm.get('email')?.touched">
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="feedbackForm.get('email')?.invalid && feedbackForm.get('email')?.touched">
+                                    Enter a valid email address.
+                                </small>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Order ID
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-box"></i>
+
+                                    <input type="text" formControlName="orderId" placeholder="HN-2026-0001">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="row mt-2 g-4">
+
+                            <!-- Category -->
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+
+                                    Feedback Category *
+
+                                </label>
+
+                                <div class="glass-select">
+
+                                    <i class="bi bi-grid"></i>
+
+                                    <select formControlName="category"
+                                        [class.input-invalid]="feedbackForm.get('category')?.invalid && feedbackForm.get('category')?.touched">
+                                        <option value="">Select Category</option>
+                                        <option>Furniture</option>
+                                        <option>Delivery</option>
+                                        <option>Customer Support</option>
+                                        <option>Website</option>
+                                        <option>Suggestion</option>
+                                    </select>
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="feedbackForm.get('category')?.invalid && feedbackForm.get('category')?.touched">
+                                    Please select a category.
+                                </small>
+
+                            </div>
+
+                            <!-- Rating -->
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+
+                                    Overall Rating
+
+                                </label>
+
+                                <div class="glass-rating">
+
+                                    <button type="button" class="star-btn"
+                                        *ngFor="let star of [1,2,3,4,5]"
+                                        [class.active]="star <= selectedRating"
+                                        [style.color]="star <= selectedRating ? '#FBC02D' : '#ccc'"
+                                        (click)="setRating(star)">
+                                        ★
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Feedback -->
+
+                            <div class="col-12">
+
+                                <label class="glass-label">
+
+                                    Share Your Experience *
+
+                                </label>
+
+                                <div class="glass-textarea">
+
+                                    <textarea rows="6" formControlName="experience"
+                                        placeholder="Tell us what you liked..."
+                                        [class.input-invalid]="feedbackForm.get('experience')?.invalid && feedbackForm.get('experience')?.touched"></textarea>
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="feedbackForm.get('experience')?.invalid && feedbackForm.get('experience')?.touched">
+                                    Please share your experience.
+                                </small>
+
+                            </div>
+
+                            <!-- Upload -->
+
+                            <div class="col-12">
+
+                                <label class="glass-label">
+
+                                    Upload Screenshot (Optional)
+
+                                </label>
+
+                                <div class="glass-upload" (click)="fileInput.click()">
+
+                                    <i class="bi bi-cloud-arrow-up-fill"></i>
+
+                                    <h5>
+
+                                        Drag & Drop
+
+                                    </h5>
+
+                                    <span>
+                                        {{ selectedFileName || 'or click to browse image' }}
+                                    </span>
+
+                                    <input #fileInput type="file" accept="image/*" hidden
+                                        (change)="onFileSelected($event)">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="row mt-5">
+
+                            <div class="col-12">
+
+                                <div class="glass-terms">
+
+                                    <div class="form-check">
+
+                                        <input class="form-check-input" type="checkbox" id="agree"
+                                            formControlName="agree">
+
+                                        <label class="form-check-label" for="agree">
+
+                                            I agree that HomeNest may use my feedback to improve its products and
+                                            services.
+
+                                        </label>
+
+                                    </div>
+                                    <small class="text-danger"
+                                        *ngIf="feedbackForm.get('agree')?.invalid && feedbackForm.get('agree')?.touched">
+                                        You must agree before submitting.
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="row mt-5">
+
+                            <div class="col-12">
+
+                                <div class="d-flex justify-content-center gap-4 flex-wrap">
+
+                                    <button type="button" class="glass-btn glass-btn-secondary" (click)="resetForm()">
+
+                                        Reset
+
+                                    </button>
+
+                                    <button type="submit" class="glass-btn glass-btn-primary">
+
+                                        Submit Feedback
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

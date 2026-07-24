@@ -1,0 +1,771 @@
+/*=====================================
+Google Font
+=====================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+/*=====================================
+Background
+=====================================*/
+
+.feedback-page {
+
+    min-height: 100vh;
+
+    padding: 40px 0;
+
+    background:
+        radial-gradient(circle at top left, #88d6ff 0%, transparent 30%),
+        radial-gradient(circle at top right, #d1a8ff 0%, transparent 35%),
+        radial-gradient(circle at bottom left, #74ffd4 0%, transparent 30%),
+        linear-gradient(135deg, #eef5ff, #f7fbff, #ffffff);
+
+    overflow: hidden;
+
+}
+
+/*=====================================
+Glass Card
+=====================================*/
+
+.glass-card {
+
+    background: rgba(255, 255, 255, .20);
+
+    backdrop-filter: blur(25px);
+
+    -webkit-backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255, 255, 255, .45);
+
+    border-radius: 35px;
+
+    padding: 45px;
+
+    box-shadow:
+
+        0 15px 40px rgba(0, 0, 0, .10),
+
+        inset 0 1px rgba(255, 255, 255, .8),
+
+        inset 0 -1px rgba(255, 255, 255, .15);
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+/* Gloss Effect */
+
+.glass-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+
+    height: 350px;
+
+    background: rgba(255, 255, 255, .20);
+
+    filter: blur(10px);
+
+    border-radius: 50%;
+
+    top: -160px;
+
+    right: -120px;
+
+}
+
+/*=====================================
+Header
+=====================================*/
+
+.glass-header {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+.glass-logo {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 40px;
+
+    color: #ff6a00;
+
+    background: rgba(255, 255, 255, .25);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, .50);
+
+    box-shadow:
+
+        inset 0 2px rgba(255, 255, 255, .7),
+
+        0 10px 25px rgba(0, 0, 0, .10);
+
+}
+
+.glass-header h1 {
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    color: #2c2c2c;
+
+}
+
+.glass-header p {
+
+    color: #666;
+
+    font-size: 16px;
+
+}
+
+.glass-line {
+
+    border-color: rgba(255, 255, 255, .45);
+
+    margin: 35px 0;
+
+}
+
+/*=========================================
+Labels
+=========================================*/
+
+.glass-label {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    font-weight: 600;
+
+    color: #3d3d3d;
+
+    font-size: 15px;
+
+}
+
+/*=========================================
+Liquid Glass Input
+=========================================*/
+
+.glass-input {
+
+    height: 68px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 22px;
+
+    gap: 15px;
+
+    border-radius: 40px;
+
+    background: rgba(255, 255, 255, .28);
+
+    border: 1px solid rgba(255, 255, 255, .55);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+
+        inset 0 2px rgba(255, 255, 255, .90),
+
+        inset 0 -2px rgba(255, 255, 255, .15),
+
+        0 12px 25px rgba(0, 0, 0, .08);
+
+    transition: .35s;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+/* Liquid Reflection */
+
+.glass-input::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 8px;
+
+    right: 8px;
+
+    top: 5px;
+
+    height: 45%;
+
+    border-radius: 35px;
+
+    background: linear-gradient(180deg,
+
+            rgba(255, 255, 255, .70),
+
+            rgba(255, 255, 255, .08));
+
+    pointer-events: none;
+
+}
+
+/* Hover */
+
+.glass-input:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+
+        0 15px 30px rgba(0, 0, 0, .32),
+
+        inset 0 2px rgba(255, 255, 255, .90);
+
+}
+
+/* Focus */
+
+.glass-input:focus-within {
+
+    border-color: #6cc8ff;
+
+    box-shadow:
+
+        0 0 30px rgba(90, 180, 255, .30),
+
+        inset 0 2px rgba(255, 255, 255, .90);
+
+}
+
+/* Icon */
+
+.glass-input i {
+
+    font-size: 22px;
+
+    color: #4d77ff;
+
+    z-index: 2;
+
+}
+
+/* Input */
+
+.glass-input input {
+
+    flex: 1;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    color: #222;
+
+    z-index: 2;
+
+}
+
+.glass-input input::placeholder {
+
+    color: #888;
+
+}
+
+/*==========================================
+Glass Select
+==========================================*/
+
+.glass-select {
+
+    height: 68px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 22px;
+
+    gap: 15px;
+
+    border-radius: 40px;
+
+    background: rgba(255, 255, 255, .28);
+
+    border: 1px solid rgba(255, 255, 255, .55);
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+
+        inset 0 2px rgba(255, 255, 255, .9),
+
+        0 12px 25px rgba(0, 0, 0, .08);
+
+}
+
+.glass-select:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+
+        0 15px 30px rgba(0, 0, 0, .32),
+
+        inset 0 2px rgba(255, 255, 255, .90);
+}
+
+.glass-select i {
+
+    font-size: 22px;
+
+    color: #5d7cff;
+
+}
+
+.glass-select select {
+
+    flex: 1;
+
+    background: none;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 16px;
+
+}
+
+
+/*==========================================
+Rating
+==========================================*/
+
+.glass-rating {
+
+    display: flex;
+
+    gap: 18px;
+
+    padding: 10px 0;
+
+}
+
+.star-btn {
+
+    width: 58px;
+
+    height: 58px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, .5);
+
+    background: rgba(255, 255, 255, .30);
+
+    backdrop-filter: blur(20px);
+
+    font-size: 30px;
+
+    color: #ffc107;
+
+    transition: .35s;
+
+    box-shadow:
+
+        0 10px 20px rgba(0, 0, 0, .08),
+
+        inset 0 2px rgba(255, 255, 255, .8);
+
+}
+
+.star-btn:hover {
+
+    transform: translateY(-8px) scale(1.08);
+    box-shadow:
+
+        0 15px 30px rgba(0, 0, 0, .32),
+
+        inset 0 2px rgba(255, 255, 255, .90);
+}
+
+
+/*==========================================
+Textarea
+==========================================*/
+
+.glass-textarea {
+
+    border-radius: 30px;
+
+    padding: 20px;
+
+    background: rgba(255, 255, 255, .28);
+
+    border: 1px solid rgba(138, 138, 138, 0.5);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+
+        0 12px 25px rgba(0, 0, 0, .08),
+
+        inset 0 2px rgba(255, 255, 255, .8);
+
+}
+
+.glass-textarea textarea {
+
+    width: 100%;
+
+    background: none;
+
+    border: none;
+
+    outline: none;
+
+    resize: none;
+
+    font-size: 16px;
+
+}
+
+
+/*==========================================
+Upload
+==========================================*/
+
+.glass-upload {
+
+    height: 220px;
+
+    border-radius: 35px;
+
+    background: rgba(255, 255, 255, .25);
+
+    border: 2px dashed rgba(188, 186, 186, 0.55);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    backdrop-filter: blur(20px);
+
+    transition: .35s;
+
+}
+
+.glass-upload:hover {
+
+    transform: translateY(-5px);
+    box-shadow:
+
+        0 15px 30px rgba(0, 0, 0, .32),
+
+        inset 0 2px rgba(255, 255, 255, .90);
+
+}
+
+.glass-upload i {
+
+    font-size: 55px;
+
+    color: #4d8cff;
+
+    margin-bottom: 18px;
+
+}
+
+.glass-upload h5 {
+
+    font-weight: 600;
+
+}
+
+.glass-upload span {
+
+    color: #666;
+
+}
+
+.glass-upload input {
+
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0;
+
+    cursor: pointer;
+
+}
+
+
+
+/*==========================================
+Terms
+==========================================*/
+
+.glass-terms {
+
+    padding: 20px 25px;
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, .20);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .40);
+
+    box-shadow:
+
+        inset 0 2px rgba(255, 255, 255, .75),
+
+        0 10px 25px rgba(0, 0, 0, .06);
+
+}
+
+.glass-terms:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+
+        0 15px 30px rgba(0, 0, 0, .32),
+
+        inset 0 2px rgba(255, 255, 255, .90);
+}
+
+.form-check-input {
+
+    width: 22px;
+
+    height: 22px;
+
+    cursor: pointer;
+
+}
+
+.form-check-label {
+
+    margin-left: 8px;
+
+    font-weight: 500;
+
+    color: #444;
+
+}
+
+
+/*==========================================
+Liquid Button
+==========================================*/
+
+.glass-btn {
+
+    position: relative;
+
+    overflow: hidden;
+
+    min-width: 240px;
+
+    height: 68px;
+
+    border: none;
+
+    border-radius: 45px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    color: #fff;
+
+    transition: .4s;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+
+        0 18px 35px rgba(0, 0, 0, .15),
+
+        inset 0 2px rgba(255, 255, 255, .75);
+
+}
+
+/* Shine */
+
+.glass-btn::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: -150%;
+
+    width: 60%;
+
+    height: 100%;
+
+    background:
+
+        linear-gradient(120deg,
+
+            transparent,
+
+            rgba(255, 255, 255, .85),
+
+            transparent);
+
+    transform: skewX(-25deg);
+
+    transition: .8s;
+
+}
+
+.glass-btn:hover::before {
+
+    left: 160%;
+
+}
+
+
+/* Primary */
+
+.glass-btn-primary {
+
+    background:
+
+        linear-gradient(135deg,
+
+            #ff7b32,
+
+            #ff3b2e);
+
+}
+
+
+/* Secondary */
+
+.glass-btn-secondary {
+
+    color: #222;
+
+    background:
+
+        rgba(255, 255, 255, .35);
+
+    border: 1px solid rgba(255, 255, 255, .50);
+
+}
+
+
+/* Hover */
+
+.glass-btn:hover {
+
+    transform:
+
+        translateY(-6px) scale(1.03);
+
+    box-shadow:
+
+        0 28px 45px rgba(0, 0, 0, .20);
+
+}
+
+.glass-btn:active {
+
+    transform: scale(.98);
+
+}
+
+.input-invalid {
+    border: 2px solid #dc3545 !important;
+}
+
+.star-btn.active {
+    color: #ffc107;
+}
+
+/*=====================================
+Responsive
+=====================================*/
+
+@media(max-width:768px) {
+
+    .glass-card {
+
+        padding: 30px 22px;
+
+        border-radius: 25px;
+
+    }
+
+    .glass-header h1 {
+
+        font-size: 30px;
+
+    }
+
+    .glass-logo {
+
+        width: 75px;
+        height: 75px;
+        font-size: 32px;
+
+    }
+
+}

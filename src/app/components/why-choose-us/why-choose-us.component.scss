@@ -1,0 +1,273 @@
+/*==================================================
+WHY SHOP WITH US SECTION
+Grayscale (Black / White / Gray) Edition
+==================================================*/
+
+#why-us{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at top right,#f3f4f6 0%,transparent 35%),
+        radial-gradient(circle at bottom left,#eef1f5 0%,transparent 35%),
+        linear-gradient(135deg,#ffffff,#fafafa,#ffffff);
+
+}
+
+/* Floating Glow */
+
+#why-us::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+
+    height:400px;
+
+    border-radius:50%;
+
+    background:rgba(31,41,55,.06);
+
+    filter:blur(110px);
+
+    top:-140px;
+
+    right:-100px;
+
+}
+
+#why-us::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:380px;
+
+    height:380px;
+
+    border-radius:50%;
+
+    background:rgba(100,116,139,.08);
+
+    filter:blur(110px);
+
+    bottom:-120px;
+
+    left:-100px;
+
+}
+
+/*=========================================
+Heading
+=========================================*/
+
+.section-label{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    backdrop-filter:blur(18px);
+
+}
+
+.label-furniture{
+
+    color:#1F2937;
+
+    background:rgba(31,41,55,.12);
+
+    border:1px solid rgba(31,41,55,.25);
+
+}
+
+#why-us h2{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+.text-muted-soft{
+
+    color:#64748b;
+
+}
+
+/*=========================================
+FEATURE CARD
+=========================================*/
+
+#why-us .p-4{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:26px;
+
+    background:rgba(255,255,255,.4);
+
+    backdrop-filter:blur(22px);
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.5);
+
+    box-shadow:
+        0 12px 30px rgba(15,23,42,.06),
+        inset 0 1px rgba(255,255,255,.8);
+
+    transition:.4s ease;
+
+}
+
+#why-us .p-4:hover{
+
+    transform:translateY(-10px);
+
+    background:rgba(255,255,255,.6);
+
+    border-color:rgba(31,41,55,.25);
+
+    box-shadow:
+        0 25px 50px rgba(15,23,42,.14),
+        inset 0 1px rgba(255,255,255,.9);
+
+}
+
+/*=========================================
+FEATURE ICON
+=========================================*/
+
+.hn-feature-icon{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:82px;
+
+    height:82px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.4);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(31,41,55,.16);
+
+    box-shadow:
+        0 15px 30px rgba(15,23,42,.10),
+        inset 0 1px rgba(255,255,255,.85);
+
+    transition:.45s ease;
+
+}
+
+.hn-feature-icon i{
+
+    font-size:32px;
+
+    color:#1F2937;
+
+    transition:.4s ease;
+
+}
+
+/* Hover */
+
+#why-us .p-4:hover .hn-feature-icon{
+
+    transform:translateY(-6px) rotate(-6deg) scale(1.06);
+
+    background:linear-gradient(135deg,#1F2937,#374151);
+
+    border-color:rgba(31,41,55,.5);
+
+    box-shadow:
+        0 20px 40px rgba(15,23,42,.25),
+        inset 0 1px rgba(255,255,255,.3);
+
+}
+
+#why-us .p-4:hover .hn-feature-icon i{
+
+    color:#fff;
+
+    transform:scale(1.1);
+
+}
+
+/*=========================================
+TEXT
+=========================================*/
+
+#why-us h6{
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+    transition:.3s;
+
+}
+
+#why-us .p-4:hover h6{
+
+    color:#1F2937;
+
+}
+
+/*=========================================
+Responsive
+=========================================*/
+
+@media(max-width:768px){
+
+    #why-us h2{
+
+        font-size:28px;
+
+    }
+
+    .hn-feature-icon{
+
+        width:68px;
+
+        height:68px;
+
+        border-radius:20px;
+
+    }
+
+    .hn-feature-icon i{
+
+        font-size:26px;
+
+    }
+
+}

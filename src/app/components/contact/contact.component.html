@@ -1,0 +1,232 @@
+<div class="contact-page">
+
+    <div class="container py-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-xl-8 col-lg-9 col-md-10">
+
+                <div class="glass-card">
+
+                    <div class="glass-header text-center">
+
+                        <div class="glass-logo">
+
+                            <i class="bi bi-house-heart-fill"></i>
+
+                        </div>
+
+                        <h1 class="mt-3 mb-2">
+                            Contact Maharaja
+                        </h1>
+
+                        <p class="mb-0">
+                            Looking for furniture or home appliances? Tell us what you need, we'll get back to you
+                            shortly.
+                        </p>
+
+                    </div>
+
+                    <hr class="glass-line">
+
+                    <form [formGroup]="contactForm" (ngSubmit)="submitContact()">
+                        <div class="row g-4">
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Full Name *
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-person"></i>
+
+                                    <input type="text" formControlName="fullName" placeholder="Enter your name"
+                                        maxlength="40"
+                                        [class.input-invalid]="contactForm.get('fullName')?.invalid && contactForm.get('fullName')?.touched"
+                                        (input)="onLettersOnlyInput($event, 'fullName')">
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="contactForm.get('fullName')?.invalid && contactForm.get('fullName')?.touched">
+                                    Enter a valid name (letters only).
+                                </small>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Mobile Number *
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-telephone"></i>
+
+                                    <input type="text" maxlength="10" formControlName="mobile"
+                                        placeholder="9952843976" inputmode="numeric"
+                                        [class.input-invalid]="contactForm.get('mobile')?.invalid && contactForm.get('mobile')?.touched"
+                                        (input)="onMobileInput($event)">
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="contactForm.get('mobile')?.invalid && contactForm.get('mobile')?.touched">
+                                    Enter a valid 10-digit mobile number.
+                                </small>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    Email Address *
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-envelope"></i>
+
+                                    <input type="email" formControlName="email" placeholder="your@email.com"
+                                        [class.input-invalid]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+
+                                </div>
+                                <small class="text-danger"
+                                    *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+                                    Enter a valid email address.
+                                </small>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="glass-label">
+                                    City
+                                </label>
+
+                                <div class="glass-input">
+
+                                    <i class="bi bi-geo-alt"></i>
+
+                                    <input type="text" formControlName="city" placeholder="Enter your city"
+                                        (input)="onLettersOnlyInput($event, 'city')">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="row mt-2 g-4">
+
+                            <!-- Product Category -->
+
+                            <div class="col-12">
+
+                                <label class="glass-label">
+
+                                    Interested In
+
+                                </label>
+
+                                <div class="glass-select">
+
+                                    <i class="bi bi-lamp"></i>
+
+                                    <select formControlName="productCategory">
+                                        <option value="">Select Category</option>
+                                        <option *ngFor="let category of productCategories" [value]="category">
+                                            {{ category }}
+                                        </option>
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Message -->
+
+                            <div class="col-12">
+
+                                <label class="glass-label">
+
+                                    Message
+
+                                </label>
+
+                                <div class="glass-textarea">
+
+                                    <textarea rows="5" formControlName="message"
+                                        placeholder="Tell us what you're looking for..."></textarea>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="row mt-5">
+
+                            <div class="col-12">
+
+                                <div class="glass-terms">
+
+                                    <div class="form-check">
+
+                                        <input class="form-check-input" type="checkbox" id="contactAgree"
+                                            formControlName="agree">
+
+                                        <label class="form-check-label" for="contactAgree">
+
+                                            I agree to be contacted by HomeNest.
+
+                                        </label>
+
+                                    </div>
+                                    <small class="text-danger"
+                                        *ngIf="contactForm.get('agree')?.invalid && contactForm.get('agree')?.touched">
+                                        You must agree before submitting.
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="row mt-5">
+
+                            <div class="col-12">
+
+                                <div class="d-flex justify-content-center gap-4 flex-wrap">
+
+                                    <button type="button" class="glass-btn glass-btn-secondary" (click)="resetForm()">
+
+                                        Reset
+
+                                    </button>
+
+                                    <button type="submit" class="glass-btn glass-btn-primary">
+
+                                        Send Message
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

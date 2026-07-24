@@ -1,0 +1,99 @@
+<div class="hn-topbar d-none d-md-block">
+  <div class="container d-flex justify-content-between align-items-center py-1">
+    <div class="d-flex gap-3">
+      <span><i class="bi bi-geo-alt-fill" style="color: red;"></i> Chennai, Tamil Nadu</span>
+      <span><i class="bi bi-truck" style="color: orangered;"></i> Free Delivery on orders above ₹999</span>
+    </div>
+    <div class="d-flex gap-3">
+      <a href="tel:+911234567890"><i class="bi bi-telephone-fill" style="color: #0046FF;"></i> +91 9952843976</a>
+      <a href="#">Track Order</a>
+      <a href="#">Help</a>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top hn-navbar shadow-sm">
+  <div class="container">
+    <a class="navbar-brand glass-logo" href="#">
+      <span class="glass-home">Maha</span>
+      <span class="glass-nest">Raja</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hnNavContent"
+      aria-controls="hnNavContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="hnNavContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+            Home
+          </a>
+        </li>
+
+        <!-- FURNITURE DROPDOWN -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Furniture
+          </a>
+          <ul class="dropdown-menu shadow border-0">
+            <li *ngFor="let c of furnitureMenu">
+              <a class="dropdown-item" routerLink="/furnitures">{{ c }}</a>
+            </li>
+          </ul>
+        </li>
+
+        <!-- APPLIANCES DROPDOWN -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Appliances
+          </a>
+          <ul class="dropdown-menu shadow border-0">
+            <li *ngFor="let c of applianceMenu">
+              <a class="dropdown-item" routerLink="/home-appliences">{{ c }}</a>
+            </li>
+          </ul>
+        </li>
+
+
+        <li class="nav-item">
+          <a class="nav-link" href="#deals" routerLinkActive="active">
+            Deals
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#why-us" routerLinkActive="active">
+            Why Us
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+      <form class="d-none d-xl-flex me-3" role="search">
+        <input class="form-control form-control-sm rounded-pill" type="search" placeholder="Search products..."
+          style="min-width:220px;" />
+      </form>
+
+      <div class="d-flex gap-3 align-items-center">
+        <a href="#" class="text-dark fs-5 position-relative">
+          <i class="bi  bi-heart"></i>
+          <span class="badge rounded-pill bg-hn-primary position-absolute top-0 start-100 translate-middle"
+            style="font-size:0.55rem;">3</span>
+        </a>
+        <a href="#" class="text-dark fs-5 position-relative">
+          <i class="bi bi-cart3"></i>
+          <span class="badge rounded-pill bg-hn-secondary position-absolute top-0 start-100 translate-middle"
+            style="font-size:0.55rem;">2</span>
+        </a>
+        <a routerLink="/feed-back" class="btn btn-hn-primary btn-sm d-none d-lg-inline-flex">Feed Back</a>
+      </div>
+    </div>
+  </div>
+</nav>

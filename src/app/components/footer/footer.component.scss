@@ -1,0 +1,140 @@
+.hn-footer {
+  background-color: var(--hn-dark);
+}
+
+.text-brand-primary {
+  color: var(--hn-primary);
+}
+
+.hn-footer-links li {
+  margin-bottom: 8px;
+}
+
+.hn-footer-links a {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.hn-footer-links a:hover {
+  color: var(--hn-primary);
+}
+
+/*==================================================
+SOCIAL ICONS
+Proper Alignment + Smooth Hover (FIXED)
+==================================================*/
+
+.social-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.social-icons a{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50px;
+
+    background-color:rgba(255,255,255,.12);
+
+    color:#fff !important;
+
+    font-size:18px;
+
+    text-decoration:none;
+
+    transition:color .35s ease, background-color .35s ease, transform .35s ease;
+
+}
+
+/* Icon glyph must inherit the anchor's color, not set its own */
+
+.social-icons a i{
+
+    color:inherit !important;
+
+}
+
+/*=========================================
+FACEBOOK
+=========================================*/
+
+.social-icons a.facebook:hover{
+
+    color:#293681 !important;
+
+    background-color:#fff !important;
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+INSTAGRAM
+=========================================*/
+
+.social-icons a.instagram:hover{
+
+    color:#FF62BB !important;
+
+    background-color:#fff !important;
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+TWITTER / X
+=========================================*/
+
+.social-icons a.twitter:hover{
+
+    color:#000000 !important;
+
+    background-color:#fff !important;
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+WHATSAPP
+=========================================*/
+
+.social-icons a.whatsapp:hover{
+
+    color:#1A312C !important;
+
+    background-color:#fff !important;
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+YOUTUBE
+=========================================*/
+
+.social-icons a.youtube:hover{
+
+    color:#F62440 !important;
+
+    background-color:#fff !important;
+
+    transform:translateY(-4px);
+
+}

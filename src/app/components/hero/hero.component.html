@@ -1,0 +1,90 @@
+<section id="home">
+  <div id="hnHeroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#hnHeroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#hnHeroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#hnHeroCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="hn-hero-slide">
+          <img [src]="slides[0].image" alt="Living room furniture" />
+          <div class="hn-hero-slide-overlay" style="background:linear-gradient(90deg, rgba(31,41,55,0.78) 0%, rgba(31,41,55,0.35) 55%, rgba(31,41,55,0.05) 100%);"></div>
+          <div class="container hn-hero-slide-content">
+            <div class="row">
+              <div class="col-lg-6 text-white">
+                <span class="section-label label-furniture mb-3">Furniture Collection</span>
+                <h1 class="display-5 fw-bold mt-3 mb-3">Furnish Your Home Like Never Before</h1>
+                <p class="lead mb-4 text-white-50">Sofas, beds &amp; dining sets crafted for Indian homes — premium quality, honest prices.</p>
+                <a href="#furniture" class="btn btn-hn-primary btn-lg">Shop Furniture</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="hn-hero-slide">
+          <img [src]="slides[1].image" alt="Home appliances kitchen" />
+          <div class="hn-hero-slide-overlay" style="background:linear-gradient(90deg, rgba(15,23,42,0.8) 0%, rgba(15,23,42,0.4) 55%, rgba(15,23,42,0.05) 100%);"></div>
+          <div class="container hn-hero-slide-content">
+            <div class="row">
+              <div class="col-lg-6 text-white">
+                <span class="section-label label-appliance mb-3">Home Appliances</span>
+                <h1 class="display-5 fw-bold mt-3 mb-3">Upgrade Your Kitchen &amp; Home</h1>
+                <p class="lead mb-4 text-white-50">Refrigerators, washing machines &amp; ACs from trusted brands — with easy EMI options.</p>
+                <a href="#appliances" class="btn btn-hn-secondary btn-lg">Shop Appliances</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="hn-hero-slide">
+          <img [src]="slides[2].image" alt="Dining and lifestyle" />
+          <div class="hn-hero-slide-overlay" style="background:linear-gradient(90deg, rgba(31,41,55,0.78) 0%, rgba(31,41,55,0.35) 55%, rgba(31,41,55,0.05) 100%);"></div>
+          <div class="container hn-hero-slide-content">
+            <div class="row">
+              <div class="col-lg-6 text-white">
+                <span class="section-label label-furniture mb-3">Festive Offer</span>
+                <h1 class="display-5 fw-bold mt-3 mb-3">Up to 40% Off — This Week Only</h1>
+                <p class="lead mb-4 text-white-50">Everything your home needs, in one place — furniture and appliances together.</p>
+                <div class="d-flex gap-3">
+                  <a href="#deals" class="btn btn-hn-primary btn-lg">View Deals</a>
+                  <a href="#contact" class="btn btn-outline-light btn-lg">Get Quote</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#hnHeroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#hnHeroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <div class="bg-light-warm py-4">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-3" *ngFor="let s of stats">
+          <h3 class="fw-bold mb-0">{{ s.value }}</h3>
+          <small class="text-muted-soft">{{ s.label }}</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-brands></app-brands>
+<app-categories></app-categories>
+<app-deals></app-deals>
+<app-why-choose-us></app-why-choose-us>
+<app-testimonials></app-testimonials>
+
